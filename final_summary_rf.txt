@@ -1,0 +1,28 @@
+================================================================================
+FINAL SUMMARY
+================================================================================
+
+Preprocessing Configuration:
+  Duplicates: 1
+  Outliers Treatment: 0
+  New Features: 1
+  Scale Type: 2
+  Sampling Method: 0
+
+Best Random Forest Hyperparameters:
+  bootstrap: True
+  max_depth: 20
+  max_features: sqrt
+  min_samples_leaf: 1
+  min_samples_split: 5
+  n_estimators: 200
+
+Performance Metrics:
+  Cross-Validation Accuracy: 0.7977
+  Validation Accuracy: 0.8083
+  Validation F1-Score: 0.8086
+  Test Accuracy: 0.7675
+  Test F1-Score: 0.7675
+
+Training Duration: 134.87 seconds
+================================================================================

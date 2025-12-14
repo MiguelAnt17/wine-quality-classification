@@ -1,0 +1,9 @@
+{
+    "duplicates": 0,
+    "outliers_treatment": 1,
+    "new_features": 0,
+    "scale_type": 2,
+    "sampling_method": 0,
+    "cv_accuracy": 0.75,
+    "cv_f1": 0.7503478260869566
+}
